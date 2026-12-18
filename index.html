@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sanjana Sudhank K | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <a href="#" class="logo">Sanjana<span>.</span></a>
+    <nav class="nav-links" aria-label="Primary Navigation">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact" class="nav-cta">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <div class="hero-inner">
+        <p class="hero-badge">CSE Student · Bio-Inspired Tech &amp; UI/UX</p>
+        <h1>Hi, I&apos;m <span>Sanjana Sudhank K</span>.</h1>
+        <p class="hero-sub">
+          Building practical software, embedded hardware prototypes, and clean interfaces.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="#contact" class="btn btn-ghost">Get in Touch</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="section-head">
+        <p class="eyebrow">About Me</p>
+        <h2>Science roots, systems curiosity.</h2>
+      </div>
+      <div class="about-box">
+        <p>
+          I&apos;m a Computer Science engineering student with a science background who loves learning new things and exploring interdisciplinary ideas. I work across C, Java, Python, and HTML/CSS, and I enjoy turning concepts into tangible builds—from air-purifying hardware prototypes to BIS misuse detection and UI/UX wireframes.
+        </p>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="section-head">
+        <p class="eyebrow">Projects</p>
+        <h2>Selected Work</h2>
+      </div>
+      <div class="projects-grid">
+        <article class="project-card accent-lime">
+          <span class="tag">Embedded Systems · Bio-Inspired Hardware</span>
+          <h3>Algae Biofilm Air-Purifying System</h3>
+          <p class="meta">Arduino Uno &amp; ESP32 Prototypes · Sensing &amp; Actuation</p>
+          <p class="desc">
+            Air-purifying concept pairing biological CO2 uptake with microcontroller-driven sensing and airflow control.
+          </p>
+        </article>
+
+        <article class="project-card accent-amber">
+          <span class="tag">Machine Learning · Fraud/Risk Triage</span>
+          <h3>BIS MarkGuard — Standard Mark Misuse Detection</h3>
+          <p class="meta">Tabular Feature Engineering · Python / scikit-learn</p>
+          <p class="desc">
+            Risk-scoring pipeline flagging potentially fake or risky Bureau of Indian Standards claims via metadata and heuristics.
+          </p>
+        </article>
+
+        <article class="project-card accent-violet">
+          <span class="tag">UI/UX Design Intern · 5-Day Intensive</span>
+          <h3>Figma Product &amp; Flow Prototypes</h3>
+          <p class="meta">Wireframes · Component Flows · Interactive UI</p>
+          <p class="desc">
+            Created wireframes, component flows, and interactive prototypes bridging design thinking with frontend code.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="section-head">
+        <p class="eyebrow">Skills</p>
+        <h2>Toolkit</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-box">
+          <h3>Languages</h3>
+          <div class="chips">
+            <span>Python</span>
+            <span>Java</span>
+            <span>C</span>
+            <span>SQL</span>
+            <span>HTML5</span>
+            <span>CSS3</span>
+          </div>
+        </div>
+
+        <div class="skill-box">
+          <h3>Hardware &amp; IoT</h3>
+          <div class="chips">
+            <span>Arduino Uno</span>
+            <span>Arduino IDE</span>
+            <span>ESP32</span>
+            <span>Sensors &amp; Actuators</span>
+            <span>Breadboard Prototyping</span>
+          </div>
+        </div>
+
+        <div class="skill-box">
+          <h3>Design &amp; Creative</h3>
+          <div class="chips">
+            <span>Figma (UI/UX)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="section-head">
+        <p class="eyebrow">Contact</p>
+        <h2>Let&apos;s Connect</h2>
+      </div>
+      <form id="contactForm" class="contact-card" novalidate>
+        <div class="form-row">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" required />
+          <small class="error-msg" data-for="name"></small>
+        </div>
+
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required />
+          <small class="error-msg" data-for="email"></small>
+        </div>
+
+        <div class="form-row">
+          <label for="message">Message</label>
+          <textarea
+            id="message"
+            name="message"
+            rows="4"
+            placeholder="Share a project idea, collaboration, or note..."
+            required
+          ></textarea>
+          <small class="error-msg" data-for="message"></small>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Send Message</button>
+        <p id="formFeedback" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Sanjana Sudhank K &middot; Built with HTML, CSS &amp; JavaScript</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
