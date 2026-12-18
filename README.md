@@ -1,6 +1,6 @@
 # Sanjana Sudhank K — Portfolio Website
 
-A responsive personal portfolio website built with semantic HTML5, CSS3, and vanilla JavaScript, featuring a dark editorial layout with accent cards, a layered gradient/grid hero (no personal photo), structured project and skill boxes, and client-side contact form validation.
+A responsive personal portfolio website built with semantic HTML5, CSS3, and vanilla JavaScript, featuring a dark editorial layout with accent cards, a layered gradient/grid hero, structured project and skill boxes, and client-side contact form validation.
 
 ## Sections & Features
 - **Navbar:** Sticky header with section links (`About`, `Projects`, `Skills`) and a `Contact` call-to-action button.
